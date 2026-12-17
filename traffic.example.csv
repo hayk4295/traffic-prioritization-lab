@@ -1,0 +1,8 @@
+packet_id,arrival_ms,traffic_class,size_bytes
+bulk-a,0,bulk,1500
+bulk-b,1,bulk,1500
+bulk-c,2,bulk,1500
+voice-a,3,voice,250
+voice-b,4,voice,250
+voice-c,5,voice,250
+voice-d,6,voice,250
